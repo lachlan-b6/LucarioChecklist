@@ -1,0 +1,1 @@
+Three older card image references added. Aura Seeker 096, 110, 114 use candidate URLs following existing Bill’s Archive naming pattern; availability not verified. Remote slab photos not cropped. Existing image overrides preserved and can now override local images.
